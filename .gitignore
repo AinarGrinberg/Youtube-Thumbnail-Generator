@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Next.js build
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Generated & uploaded images (user content)
+thumbnail-studio/public/generated/
+thumbnail-studio/public/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/
+
+# Misc
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel
+coverage/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+next-env.d.ts
